@@ -4,7 +4,7 @@
     "slug": "Recurd",
     "version": "1.0.0",
     "orientation": "portrait",
-    "icon": "./assets/images/icon.png",
+    "icon": "./assets/images/logo.png",
     "scheme": "recurd",
     "userInterfaceStyle": "automatic",
     "ios": {
@@ -33,7 +33,9 @@
           "image": "./assets/images/logo.png",
           "imageWidth": 76
         }
-      ]
+      ],
+      "expo-image",
+      "expo-font"
     ],
     "experiments": {
       "typedRoutes": true,
