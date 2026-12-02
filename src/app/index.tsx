@@ -1,8 +1,9 @@
-import Welcome from "@/assets/images/Welcome.svg";
 import CustomButton from "@/components/ui/buttons/CustomButton";
+import { Image } from "expo-image";
 import { useRouter } from "expo-router";
-import { Image, Text, View } from 'react-native';
+import { Text, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
+import { welcome } from "../../constants/images";
 import "../../global.css";
 import { FontFamily } from "../../utils/fontFamily";
 
@@ -23,14 +24,13 @@ export default function HomeScreen() {
         </View>
         
         <View className="w-full flex-1 ">
-            <Welcome width="100%" height="100%" />
+            <Image  contentFit="contain" style={{height: "100%", width: "100%"}} source={welcome} />
         </View>
 
      
         <View className="items-center pb-6 px-5">
-          <Text style={{fontFamily: FontFamily.Inter_400Regular}} className="text-center mb-20  text-lg  text-[#5F6B63] mb-10 ">
-            A quiet space to capture your thoughts and
-            preserve everyday moments.
+          <Text style={{fontFamily: FontFamily.Inter_400Regular}} className="text-center mb-20  text-xl  text-[#5F6B63] mb-10 ">
+            A quiet space to capture your thoughts and preserve everyday moments.
           </Text>
           <CustomButton onPress={getStarted} buttonContainer="bg-[#2F3E36] px-10" >Get Started</CustomButton>
         </View>

@@ -9,6 +9,7 @@ import { useEffect } from "react";
 
 import "../../global.css";
 
+
 SplashScreen.preventAutoHideAsync()
 
 export default function Layout() {
@@ -42,13 +43,25 @@ export default function Layout() {
         title: ""
       }} />
       <Stack.Screen name="getStarted1" options={{
-        headerShown: false
+        title: "",
+        headerShadowVisible: false,
+        headerStyle: {
+          backgroundColor: "#f2f2f2"
+        }
       }}  />
      <Stack.Screen name="getStarted2" options={{
-        headerShown: false
+       title: "",
+        headerShadowVisible: false,
+        headerStyle: {
+          backgroundColor: "#f2f2f2"
+        }
       }}  />
      <Stack.Screen name="getStarted3" options={{
-        headerShown: false
+        title: "",
+        headerShadowVisible: false,
+        headerStyle: {
+          backgroundColor: "#f2f2f2"
+        }
       }}  />
     </Stack>
    
