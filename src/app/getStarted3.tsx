@@ -2,25 +2,31 @@ import CustomIcon from "@/components/ui/buttons/customIcon"
 import AnimatedDots from "@/components/ui/onboarding/AnimatedDots"
 import { Ionicons } from "@expo/vector-icons"
 import { Image } from "expo-image"
-import { useRouter } from "expo-router"
-import { Text, View } from "react-native"
+import { useNavigation, useRouter } from "expo-router"
+import { useLayoutEffect } from "react"
+import { Pressable, Text, View } from "react-native"
 import { SafeAreaView } from "react-native-safe-area-context"
 import { colors } from "../../constants/colours"
-import { onboarding3 } from "../../constants/images"
 import { FontFamily } from "../../utils/fontFamily"
 
+
+
 const GetStarted1 = () => {
-
+    
     const router = useRouter()
+    const navigation = useNavigation()
 
-    const next = () => {
-        router.push("/")
-    }
+       useLayoutEffect(() => {
+        navigation.setOptions({
+            headerLeft: () => <Pressable  onPress={() => router.push("/getStarted2")}><Ionicons name="arrow-back" size={28} color={colors.DeepGreenCharcoal} /></Pressable>
+        })
+
+    }, [navigation])
 
     return (
         <SafeAreaView className="flex-1 p-10 gap-10">
-            <View className="w-full flex-1 ">
-                <Image style={{height:"100%", width:"100%"}} source={onboarding3} contentFit="contain"/>
+            <View className="w-full flex-1">
+                <Image transition={0} style={{height:"100%", width:"100%"}} source={require("@/assets/images/onboarding3.webp")} cachePolicy="memory-disk" contentFit="cover" />
             </View>
             <View>
               <Text style={{color: colors.softGrayGreen, fontFamily: FontFamily.Lora_700Bold}} className="text-2xl text-center">Your life, in little chapters.</Text>
@@ -29,10 +35,10 @@ const GetStarted1 = () => {
                       
           <View className="flex-row items-center justify-around ">
             <AnimatedDots currentIndex={2}/>
-              <CustomIcon  onpress={next}> 
+              <CustomIcon  onpress={() => router.push("/")}> 
                 <Ionicons
                   name="arrow-forward-circle"
-                  size={36}
+                  size={40}
                   color={colors.DeepGreenCharcoal}
                 />
             </CustomIcon>
