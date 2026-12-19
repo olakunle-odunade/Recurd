@@ -10,7 +10,7 @@ const AnimatedDots = ({currentIndex} : propsType) => {
 
     return (
         <View className="flex-row gap-2">
-            {Array.from({ length: 3 }).map((_,index) =>  <AnimatedDot active={currentIndex == index} key={index} /> )}
+            {Array.from({ length: 4 }).map((_,index) =>  <AnimatedDot active={currentIndex == index} key={index} /> )}
         </View>
 
     )

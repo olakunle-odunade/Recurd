@@ -6,8 +6,8 @@ import { useNavigation, useRouter } from "expo-router"
 import { useLayoutEffect } from "react"
 import { Pressable, Text, View } from "react-native"
 import { SafeAreaView } from "react-native-safe-area-context"
-import { colors } from "../../constants/colours"
-import { FontFamily } from "../../utils/fontFamily"
+import { colors } from "../constants/colours"
+import { FontFamily } from "../utils/fontFamily"
 
 
 
@@ -26,7 +26,7 @@ const GetStarted1 = () => {
     return (
         <SafeAreaView className="flex-1 p-10 gap-10">
             <View className="w-full flex-1">
-                <Image transition={0} style={{height:"100%", width:"100%"}} source={require("@/assets/images/onboarding3.webp")} cachePolicy="memory-disk" contentFit="cover" />
+                <Image transition={0} style={{height:"100%", width:"100%"}} source={require("../assets/images/onboarding3.webp")} cachePolicy="memory-disk" contentFit="cover" />
             </View>
             <View>
               <Text style={{color: colors.softGrayGreen, fontFamily: FontFamily.Lora_700Bold}} className="text-2xl text-center">Your life, in little chapters.</Text>
@@ -35,7 +35,7 @@ const GetStarted1 = () => {
                       
           <View className="flex-row items-center justify-around ">
             <AnimatedDots currentIndex={2}/>
-              <CustomIcon  onpress={() => router.push("/")}> 
+              <CustomIcon  onpress={() => router.push("/getStarted4")}> 
                 <Ionicons
                   name="arrow-forward-circle"
                   size={40}

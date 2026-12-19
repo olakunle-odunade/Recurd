@@ -6,8 +6,8 @@ import { useNavigation, useRouter } from "expo-router"
 import { useLayoutEffect } from "react"
 import { Pressable, Text, View } from "react-native"
 import { SafeAreaView } from "react-native-safe-area-context"
-import { colors } from "../../constants/colours"
-import { FontFamily } from "../../utils/fontFamily"
+import { colors } from "../constants/colours"
+import { FontFamily } from "../utils/fontFamily"
 
 
 const GetStarted1 = () => {
@@ -26,7 +26,7 @@ const GetStarted1 = () => {
         <SafeAreaView className="flex-1 p-10  gap-10">
 
             <View className="w-full flex-1">
-                <Image transition={0} style={{height:"100%", width:"100%"}} contentFit="contain" cachePolicy="memory-disk" source={require("@/assets/images/onboarding1.webp")}/>
+                <Image transition={0} style={{height:"100%", width:"100%"}} contentFit="contain" cachePolicy="memory-disk" source={require("../assets/images/onboarding1.webp")}/>
             </View>
 
             <View>

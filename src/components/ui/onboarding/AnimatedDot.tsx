@@ -1,5 +1,5 @@
 import { View } from "react-native"
-import { colors } from "../../../../constants/colours"
+import { colors } from "../../../constants/colours"
 
 
 interface propsType {

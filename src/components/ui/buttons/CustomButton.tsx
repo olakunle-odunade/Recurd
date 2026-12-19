@@ -1,6 +1,6 @@
 import { Pressable, Text } from "react-native"
 import { twMerge } from "tailwind-merge"
-import { FontFamily } from "../../../../utils/fontFamily"
+import { FontFamily } from "../../../utils/fontFamily"
 
 
 interface propsType {
