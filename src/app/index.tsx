@@ -17,7 +17,7 @@ export default function HomeScreen() {
 
 
   return (
-      <SafeAreaView className='flex-1 items-center px-5 pt-10 pb-5' >
+      <SafeAreaView className='flex-1 items-center px-5 pt-8 pb-5' >
         <View className="flex-row items-end">
           <Image source={require("../assets/images/logo.png")} style={{height: 40, width:50}}/>
           <Text style={{fontFamily: FontFamily.Lora_700Bold}} className="text-[#82978D]  text-5xl">Recurd</Text>

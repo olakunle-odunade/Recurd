@@ -25,10 +25,10 @@ export const AppAssetsProvider = ({ children }: Props) => {
         async function loadImages() {
             try {
                 await Promise.all([
-                    Image.loadAsync(require("@/assets/images/onboarding1.webp")),
-                    Image.loadAsync(require("@/assets/images/onboarding2.webp")),
-                    Image.loadAsync(require("@/assets/images/onboarding3.webp")),
-                    Image.loadAsync(require("@/assets/images/welcome.webp")),
+                    Image.loadAsync(require("../assets/images/onboarding1.webp")),
+                    Image.loadAsync(require("../assets/images/onboarding2.webp")),
+                    Image.loadAsync(require("../assets/images/onboarding3.webp")),
+                    Image.loadAsync(require("../assets/images/welcome.webp")),
                 ]);
             } catch (error) {
                 console.warn(error);

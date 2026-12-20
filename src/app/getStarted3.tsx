@@ -24,13 +24,13 @@ const GetStarted1 = () => {
     }, [navigation])
 
     return (
-        <SafeAreaView className="flex-1 p-10 gap-10">
+        <SafeAreaView className="flex-1 p-8 gap-10">
             <View className="w-full flex-1">
                 <Image transition={0} style={{height:"100%", width:"100%"}} source={require("../assets/images/onboarding3.webp")} cachePolicy="memory-disk" contentFit="cover" />
             </View>
-            <View>
+            <View className="gap-2">
               <Text style={{color: colors.softGrayGreen, fontFamily: FontFamily.Lora_700Bold}} className="text-2xl text-center">Your life, in little chapters.</Text>
-              <Text style={{color: colors.mutedGrayGreen, fontFamily: FontFamily.Inter_400Regular}} className="text-lg text-center"> Build a personal collection of moments you can revisit anytime.</Text>
+              <Text style={{color: colors.mutedGrayGreen, fontFamily: FontFamily.Inter_400Regular}} className="text-base text-center"> Build a personal collection of moments you can revisit anytime.</Text>
             </View>
                       
           <View className="flex-row items-center justify-around ">

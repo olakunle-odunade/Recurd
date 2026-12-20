@@ -3,11 +3,12 @@ import { Pressable } from "react-native"
 
 interface propsType {
     children : ReactNode,
-    onpress?: () => void
+    onpress?: () => void,
+    disabled?: boolean
 }
-const customIcon = ({children, onpress} : propsType) => {
+const customIcon = ({children, onpress, disabled} : propsType) => {
     return (
-        <Pressable onPress={onpress}>
+        <Pressable disabled={disabled} onPress={onpress}>
             {children}
         </Pressable>
     )

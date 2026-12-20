@@ -11,6 +11,7 @@ import { FontFamily } from "../utils/fontFamily"
 
 
 const GetStarted1 = () => {
+    
         
     const router = useRouter()
     const navigation = useNavigation()
@@ -23,15 +24,15 @@ const GetStarted1 = () => {
     }, [navigation])
 
     return (
-        <SafeAreaView className="flex-1 p-10  gap-10">
+        <SafeAreaView className="flex-1 p-8  gap-10">
 
             <View className="w-full flex-1">
                 <Image transition={0} style={{height:"100%", width:"100%"}} contentFit="contain" cachePolicy="memory-disk" source={require("../assets/images/onboarding1.webp")}/>
             </View>
 
-            <View>
+            <View className="gap-2">
                 <Text style={{color: colors.softGrayGreen,fontFamily : FontFamily.Lora_700Bold}} className="text-2xl text-center">A moment just for you.</Text>
-                <Text style={{color: colors.mutedGrayGreen, fontFamily: FontFamily.Inter_400Regular}} className="text-lg text-center">Reflect on how you feel, what happened and what made today yours.</Text>
+                <Text style={{color: colors.mutedGrayGreen, fontFamily: FontFamily.Inter_400Regular}} className="text-base text-center">Reflect on how you feel, what happened and what made today yours.</Text>
             </View>
             <View className="flex-row items-center justify-around ">
                     <AnimatedDots currentIndex={0}/>
