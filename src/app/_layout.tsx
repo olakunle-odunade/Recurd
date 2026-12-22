@@ -1,3 +1,4 @@
+import { ProfileContextProvider } from "@/context/profileContext";
 import { AppAssetsProvider } from "@/providers/AppAssetsProvider";
 import { Stack } from 'expo-router';
 import * as SplashScreen from "expo-splash-screen";
@@ -16,7 +17,8 @@ export default function Layout() {
 
       return (
         <AppAssetsProvider>
-              <Stack screenOptions={{
+          <ProfileContextProvider>
+             <Stack screenOptions={{
                 animation: "none",
               }} >
                 <Stack.Screen name='index' options={indexStyle}/>
@@ -25,6 +27,9 @@ export default function Layout() {
                 <Stack.Screen name="getStarted3" options={onboardingStyle}  />
                 <Stack.Screen name="getStarted4"  options={onboardingStyle}/>
               </Stack>
+
+          </ProfileContextProvider>
+             
         </AppAssetsProvider>
 
    

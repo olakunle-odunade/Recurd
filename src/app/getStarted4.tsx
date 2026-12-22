@@ -1,6 +1,7 @@
 import CustomIcon from "@/components/ui/buttons/customIcon"
 import AnimatedDots from "@/components/ui/onboarding/AnimatedDots"
 import { colors } from "@/constants/colours"
+import { useProfile } from "@/context/profileContext"
 import { FontFamily } from "@/utils/fontFamily"
 import { Ionicons } from "@expo/vector-icons"
 import { useNavigation, useRouter } from "expo-router"
@@ -11,6 +12,7 @@ import { SafeAreaView } from "react-native-safe-area-context"
 const GetStarted4 = () => {
      const router = useRouter()
      const navigation = useNavigation()
+     const { saveName }  = useProfile()
 
 
     const [name , setName] = useState("")
@@ -22,6 +24,13 @@ const GetStarted4 = () => {
         })
 
     }, [navigation])
+
+
+    const handleSubmit = () => {
+
+        router.push("/getStarted4")
+        saveName(name)
+    }
 
     const trimmed = name.trim()
     const isValid = trimmed.length >=2
@@ -79,7 +88,7 @@ const GetStarted4 = () => {
 
             <View className="flex-row items-center justify-around ">
                 <AnimatedDots currentIndex={3}/>
-               <CustomIcon disabled={!isValid} onpress={() => router.push("/")}> 
+               <CustomIcon disabled={!isValid} onpress={handleSubmit}> 
                 <Ionicons
                   name="arrow-forward-circle"
                   size={40}
