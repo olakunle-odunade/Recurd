@@ -52,9 +52,8 @@ export const ProfileContextProvider : React.FC<ProviderProps> = ({children}) => 
          await AsyncStorage.setItem(NAME_KEY, trimmedName )
          setName(trimmedName)
 
-        
        }catch(e){
-        console.log("error saving profile", e)
+        console.warn("error saving profile", e)
 
        }
     }

@@ -26,6 +26,7 @@ export default function Layout() {
                 <Stack.Screen name="getStarted2" options={onboardingStyle} />
                 <Stack.Screen name="getStarted3" options={onboardingStyle}  />
                 <Stack.Screen name="getStarted4"  options={onboardingStyle}/>
+                <Stack.Screen name="(tabs)" options={indexStyle} />
               </Stack>
 
           </ProfileContextProvider>

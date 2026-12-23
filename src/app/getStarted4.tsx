@@ -28,7 +28,7 @@ const GetStarted4 = () => {
 
     const handleSubmit = () => {
 
-        router.push("/getStarted4")
+        router.push("/home")
         saveName(name)
     }
 
